@@ -1,0 +1,37 @@
+<meta>
+    <info author="MTASpunky" type="script" name="Balikcilik Sistemi" version="1.5" />
+
+    <script src="balik_listesi.lua" type="shared" />
+    <script src="sunucu.lua" type="server" />
+
+    <script src="olta_model.lua" type="client" />
+    <script src="olta_sistem.lua" type="client" />
+    <script src="onay_penceresi.lua" type="client" />
+    <script src="satis.lua" type="client" />
+    <script src="mini_oyun.lua" type="client" />
+    <script src="balikci_dukkan.lua" type="client" />
+    <script src="balik_envanter.lua" type="client" />
+
+    <file src="img/olta.png" type="client" />
+    <file src="img/balik_ikon.png" type="client" />
+    <file src="img/balik.png" type="client" />
+    <file src="img/hamsi.png" type="client" />
+    <file src="img/istavrit.png" type="client" />
+    <file src="img/sazan.png" type="client" />
+    <file src="img/levrek.png" type="client" />
+    <file src="img/palamut.png" type="client" />
+    <file src="img/denizanasi.png" type="client" />
+    <file src="img/kalkan.png" type="client" />
+    <file src="img/kilic.png" type="client" />
+    <file src="img/inci.png" type="client" />
+
+    <file src="ses/cekme1.mp3" type="client" />
+    <file src="ses/cekme2.mp3" type="client" />
+    <file src="ses/cekme3.mp3" type="client" />
+    <file src="ses/cekme4.mp3" type="client" />
+    <file src="ses/cekme5.mp3" type="client" />
+    <file src="ses/splash.mp3" type="client" />
+
+    <file src="model/olta.txd" type="client" />
+    <file src="model/olta.dff" type="client" />
+</meta>
