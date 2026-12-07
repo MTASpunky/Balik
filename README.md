@@ -6,6 +6,5 @@ Video Linki
 https://www.blogger.com/video.g?token=AD6v5dx0GAqP3Vma6VMwKwivFGzaIExl3hVZnJLeyXsYbkqQotTrOp6nlmOXXJGwuFdhZQR5L_shDnSuwffZ-f6Fqd3q_1y7rkPWV4GMDewkO51EFYYXRcEeEqJN93-E5J1eAGOXyuzW&origin=mtaspunky.blogspot.com
 
 -----------------------------
-"Projede eksikler ve hatalar olabilir, geliştiriciler dilediği gibi geliştirebilir. Başta yem vb. özellikler de ekleyecektim ama vazgeçtim. Mevcut halini özgürce kullanabilirsiniz."
-
+"Projede eksikler ve hatalar olabilir, geliştiriciler dilediği gibi geliştirebilir. Başka özellikler de ekleyecektim ama vazgeçtim. Mevcut halini özgürce kullanabilirsiniz."
 
